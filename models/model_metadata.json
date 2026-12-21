@@ -1,0 +1,263 @@
+{
+  "project": "KidneyCare AI",
+  "generated_at": "2026-12-21 08:15 UTC",
+  "python": "3.12.16",
+  "sklearn": "1.10.0",
+  "n_train": 320,
+  "n_test": 80,
+  "class_counts": {
+    "CKD": 250,
+    "Not CKD": 150
+  },
+  "data_cleaning": {
+    "non_numeric_values_coerced": {},
+    "invalid_categories_removed": {},
+    "implausible_values_set_missing": {
+      "sod": [
+        4.5
+      ],
+      "pot": [
+        39.0,
+        47.0
+      ]
+    },
+    "duplicates_removed": 0,
+    "rows": 400,
+    "missing_cells": 1015
+  },
+  "selection_rule": "CV recall -> CV F1 -> CV ROC-AUC -> lower CV F1 SD",
+  "deployed_model": {
+    "experiment": "B: Selected features",
+    "model": "SVM",
+    "features": [
+      "hemo",
+      "pcv",
+      "sg",
+      "sc",
+      "rbcc",
+      "htn",
+      "al",
+      "dm"
+    ],
+    "calibration": "Platt (sigmoid) scaling, internal 5-fold CV (built into the SVM pipeline)",
+    "brier_uncalibrated": 0.007439634617599757,
+    "brier_calibrated": 0.007439634617599757,
+    "metrics": {
+      "experiment": "B: Selected features",
+      "model": "SVM",
+      "n_features": 8,
+      "features_used": "hemo, pcv, sg, sc, rbcc, htn, al, dm",
+      "train_time_s": 0.1515,
+      "cv_fit_time_s": 0.1466,
+      "cv_accuracy_mean": 0.984375,
+      "cv_accuracy_std": 0.01711632992203644,
+      "cv_precision_mean": 0.9811684628474191,
+      "cv_precision_std": 0.027163379700356455,
+      "cv_recall_mean": 0.9949999999999999,
+      "cv_recall_std": 0.010000000000000009,
+      "cv_f1_mean": 0.98777030296526,
+      "cv_f1_std": 0.013200375874690527,
+      "cv_roc_auc_mean": 0.9991666666666668,
+      "cv_roc_auc_std": 0.0016666666666666607,
+      "test_accuracy": 0.9875,
+      "test_precision": 0.9803921568627451,
+      "test_recall": 1.0,
+      "test_f1": 0.9900990099009901,
+      "test_roc_auc": 1.0,
+      "test_brier": 0.007439634617599757,
+      "test_specificity": 0.9666666666666667,
+      "test_tn": 29,
+      "test_fp": 1,
+      "test_fn": 0,
+      "test_tp": 50
+    }
+  },
+  "best_full_model": {
+    "experiment": "A: All features",
+    "model": "SVM",
+    "metrics": {
+      "experiment": "A: All features",
+      "model": "SVM",
+      "n_features": 24,
+      "features_used": "all 24",
+      "train_time_s": 0.0099,
+      "cv_fit_time_s": 0.0094,
+      "cv_accuracy_mean": 0.996875,
+      "cv_accuracy_std": 0.00625,
+      "cv_precision_mean": 0.9951219512195122,
+      "cv_precision_std": 0.009756097560975618,
+      "cv_recall_mean": 1.0,
+      "cv_recall_std": 0.0,
+      "cv_f1_mean": 0.9975308641975309,
+      "cv_f1_std": 0.004938271604938294,
+      "cv_roc_auc_mean": 1.0,
+      "cv_roc_auc_std": 0.0,
+      "test_accuracy": 1.0,
+      "test_precision": 1.0,
+      "test_recall": 1.0,
+      "test_f1": 1.0,
+      "test_roc_auc": 1.0,
+      "test_brier": 0.00607952458470184,
+      "test_specificity": 1.0,
+      "test_tn": 30,
+      "test_fp": 0,
+      "test_fn": 0,
+      "test_tp": 50
+    }
+  },
+  "input_schema": {
+    "hemo": {
+      "label": "Hemoglobin",
+      "unit": "g/dL",
+      "type": "numeric",
+      "min": 3.1,
+      "max": 17.8,
+      "median": 12.6,
+      "p05": 7.58,
+      "p95": 16.9
+    },
+    "pcv": {
+      "label": "Packed Cell Volume",
+      "unit": "%",
+      "type": "numeric",
+      "min": 9.0,
+      "max": 54.0,
+      "median": 40.0,
+      "p05": 23.05,
+      "p95": 52.0
+    },
+    "sg": {
+      "label": "Specific Gravity",
+      "unit": "",
+      "options": [
+        1.005,
+        1.01,
+        1.015,
+        1.02,
+        1.025
+      ],
+      "type": "numeric",
+      "min": 1.005,
+      "max": 1.025,
+      "median": 1.02,
+      "p05": 1.01,
+      "p95": 1.025
+    },
+    "sc": {
+      "label": "Serum Creatinine",
+      "unit": "mg/dL",
+      "type": "numeric",
+      "min": 0.4,
+      "max": 76.0,
+      "median": 1.2,
+      "p05": 0.5,
+      "p95": 11.984999999999996
+    },
+    "rbcc": {
+      "label": "Red Blood Cell Count",
+      "unit": "millions/cmm",
+      "type": "numeric",
+      "min": 2.1,
+      "max": 6.5,
+      "median": 4.8,
+      "p05": 2.8,
+      "p95": 6.3
+    },
+    "htn": {
+      "label": "Hypertension",
+      "unit": "",
+      "type": "categorical",
+      "levels": [
+        "no",
+        "yes"
+      ],
+      "mode": "no"
+    },
+    "al": {
+      "label": "Albumin (urine)",
+      "unit": "grade 0\u20135",
+      "options": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "type": "numeric",
+      "min": 0.0,
+      "max": 5.0,
+      "median": 0.0,
+      "p05": 0.0,
+      "p95": 4.0
+    },
+    "dm": {
+      "label": "Diabetes Mellitus",
+      "unit": "",
+      "type": "categorical",
+      "levels": [
+        "no",
+        "yes"
+      ],
+      "mode": "no"
+    }
+  },
+  "examples": {
+    "CKD example (test set)": {
+      "hemo": 9.8,
+      "pcv": 28.0,
+      "sg": 1.01,
+      "sc": 2.5,
+      "rbcc": 3.3,
+      "htn": "yes",
+      "al": 0.0,
+      "dm": "yes"
+    },
+    "Not CKD example (test set)": {
+      "hemo": 15.0,
+      "pcv": 50.0,
+      "sg": 1.02,
+      "sc": 0.5,
+      "rbcc": 6.3,
+      "htn": "no",
+      "al": 0.0,
+      "dm": "no"
+    }
+  },
+  "selection_frequency": {
+    "sg": 1.0,
+    "al": 1.0,
+    "sc": 1.0,
+    "hemo": 1.0,
+    "pcv": 1.0,
+    "htn": 1.0,
+    "rbcc": 1.0,
+    "dm": 0.8,
+    "sod": 0.2,
+    "age": 0.0,
+    "pcc": 0.0,
+    "pe": 0.0,
+    "appet": 0.0,
+    "cad": 0.0,
+    "ba": 0.0,
+    "wbcc": 0.0,
+    "pc": 0.0,
+    "rbc": 0.0,
+    "bp": 0.0,
+    "pot": 0.0,
+    "bu": 0.0,
+    "bgr": 0.0,
+    "su": 0.0,
+    "ane": 0.0
+  },
+  "shap_mean_abs": {
+    "sg": 0.09768,
+    "hemo": 0.08523,
+    "pcv": 0.07958,
+    "al": 0.07632,
+    "dm": 0.0436,
+    "htn": 0.03603,
+    "rbcc": 0.02983,
+    "sc": 0.02415
+  }
+}

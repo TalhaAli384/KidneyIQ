@@ -1,0 +1,25 @@
+feature,importance,label
+hemo,0.22761145584652134,Hemoglobin (g/dL)
+pcv,0.17759218675486396,Packed Cell Volume (%)
+sg,0.11058523857225114,Specific Gravity
+sc,0.10818310561298465,Serum Creatinine (mg/dL)
+rbcc,0.10519496895170583,Red Blood Cell Count (millions/cmm)
+htn,0.05238935609715181,Hypertension
+al,0.0498826946143919,Albumin (urine) (grade 0–5)
+dm,0.03885314019818936,Diabetes Mellitus
+bgr,0.025332730962807186,Blood Glucose (random) (mg/dL)
+bu,0.022861837559846786,Blood Urea (mg/dL)
+sod,0.019387232520139037,Sodium (mEq/L)
+pot,0.01044456408710423,Potassium (mEq/L)
+age,0.008714777490404155,Age (years)
+pc,0.007742288577219108,Pus Cells
+appet,0.007199238226299144,Appetite
+wbcc,0.0069451708482590815,White Blood Cell Count (cells/cumm)
+su,0.006755998393507245,Sugar (urine) (grade 0–5)
+bp,0.005136644533006563,Blood Pressure (diastolic) (mm/Hg)
+pe,0.003379708027314193,Pedal Edema
+rbc,0.0020698893292404523,Red Blood Cells (urine)
+ane,0.0019936617851697863,Anemia
+pcc,0.0011412705394678513,Pus Cell Clumps
+ba,0.00030816838803653985,Bacteria
+cad,0.0002946720841186215,Coronary Artery Disease

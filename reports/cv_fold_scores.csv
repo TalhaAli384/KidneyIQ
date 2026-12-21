@@ -1,0 +1,41 @@
+experiment,model,fold,accuracy,precision,recall,f1,roc_auc
+A: All features,Logistic Regression,1,1.0,1.0,1.0,1.0,1.0
+A: All features,Logistic Regression,2,1.0,1.0,1.0,1.0,1.0
+A: All features,Logistic Regression,3,0.96875,0.9523809523809523,1.0,0.975609756097561,0.996875
+A: All features,Logistic Regression,4,0.984375,1.0,0.975,0.9873417721518988,1.0
+A: All features,Logistic Regression,5,1.0,1.0,1.0,1.0,1.0
+A: All features,Decision Tree,1,0.9375,0.9736842105263158,0.925,0.9487179487179487,0.9510416666666666
+A: All features,Decision Tree,2,0.984375,0.975609756097561,1.0,0.9876543209876543,0.978125
+A: All features,Decision Tree,3,0.9375,0.9285714285714286,0.975,0.9512195121951219,0.9234375
+A: All features,Decision Tree,4,0.984375,0.975609756097561,1.0,0.9876543209876543,0.9791666666666666
+A: All features,Decision Tree,5,0.984375,1.0,0.975,0.9873417721518988,1.0
+A: All features,Random Forest,1,1.0,1.0,1.0,1.0,1.0
+A: All features,Random Forest,2,0.984375,0.975609756097561,1.0,0.9876543209876543,0.9973958333333334
+A: All features,Random Forest,3,0.96875,0.9523809523809523,1.0,0.975609756097561,0.9979166666666666
+A: All features,Random Forest,4,1.0,1.0,1.0,1.0,0.9999999999999999
+A: All features,Random Forest,5,1.0,1.0,1.0,1.0,1.0
+A: All features,SVM,1,1.0,1.0,1.0,1.0,1.0
+A: All features,SVM,2,1.0,1.0,1.0,1.0,1.0
+A: All features,SVM,3,0.984375,0.975609756097561,1.0,0.9876543209876543,1.0
+A: All features,SVM,4,1.0,1.0,1.0,1.0,1.0
+A: All features,SVM,5,1.0,1.0,1.0,1.0,1.0
+B: Selected features,Logistic Regression,1,1.0,1.0,1.0,1.0,1.0
+B: Selected features,Logistic Regression,2,0.984375,0.975609756097561,1.0,0.9876543209876543,1.0
+B: Selected features,Logistic Regression,3,0.953125,0.9302325581395349,1.0,0.963855421686747,0.9958333333333333
+B: Selected features,Logistic Regression,4,0.96875,1.0,0.95,0.9743589743589743,0.996875
+B: Selected features,Logistic Regression,5,1.0,1.0,1.0,1.0,1.0
+B: Selected features,Decision Tree,1,0.953125,1.0,0.925,0.961038961038961,0.9723958333333332
+B: Selected features,Decision Tree,2,0.984375,0.975609756097561,1.0,0.9876543209876543,0.9791666666666667
+B: Selected features,Decision Tree,3,0.9375,0.9285714285714286,0.975,0.9512195121951219,0.9427083333333333
+B: Selected features,Decision Tree,4,1.0,1.0,1.0,1.0,1.0
+B: Selected features,Decision Tree,5,0.984375,1.0,0.975,0.9873417721518988,1.0
+B: Selected features,Random Forest,1,1.0,1.0,1.0,1.0,1.0
+B: Selected features,Random Forest,2,1.0,1.0,1.0,1.0,1.0
+B: Selected features,Random Forest,3,0.953125,0.9743589743589743,0.95,0.9620253164556962,0.9979166666666667
+B: Selected features,Random Forest,4,1.0,1.0,1.0,1.0,1.0
+B: Selected features,Random Forest,5,1.0,1.0,1.0,1.0,1.0
+B: Selected features,SVM,1,1.0,1.0,1.0,1.0,1.0
+B: Selected features,SVM,2,0.984375,0.975609756097561,1.0,0.9876543209876543,1.0
+B: Selected features,SVM,3,0.953125,0.9302325581395349,1.0,0.963855421686747,0.9958333333333333
+B: Selected features,SVM,4,0.984375,1.0,0.975,0.9873417721518988,1.0
+B: Selected features,SVM,5,1.0,1.0,1.0,1.0,1.0
